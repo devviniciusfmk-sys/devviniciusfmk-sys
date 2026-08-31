@@ -21,7 +21,7 @@
 Multi-step agentic workflows with LangGraph — including a CRM automation handling 20,000+ leads/month via WhatsApp Business API, with stateful conversation management and multi-step routing logic.
 
 **RAG Pipelines at Scale**
-Retrieval-Augmented Generation for risk analysis, scoring, and insight generation — deployed on a platform mapping 74M+ companies across 30+ data sources with 80% guaranteed accuracy.
+Retrieval-Augmented Generation for risk analysis, scoring, and insight generation — deployed on a platform mapping 74M+ companies across 30+ data sources with 80% validated accuracy.
 
 **Financial-Grade Data Pipelines**
 LGPD-compliant ETL for Open Finance (Pix, credit, accounts) under Central Bank of Brazil (Bacen) standards. Experience processing millions of Pix events/day at Stone and near real-time pipelines at Sicredi.
@@ -40,7 +40,7 @@ OpenRouter-based routing across Claude, GPT, Llama, and DeepSeek — selecting m
 | CRM leads automated / month | 20,000+ |
 | Pipeline execution time reduced | ~85% (Sicredi) |
 | Payment conversion improved | +18% (Hotmart — Pix + card) |
-| Data accuracy guaranteed | 80% enrichment pipelines |
+| Data accuracy (validated) | 80% enrichment pipelines |
 
 ---
 
@@ -78,12 +78,12 @@ OpenRouter-based routing across Claude, GPT, Llama, and DeepSeek — selecting m
 
 | Repo | What it is | Stack |
 |---|---|---|
-| [llm-agent-crm](#) | LangGraph agent automating CRM via WhatsApp — 20k leads/month | LangGraph · FastAPI · PostgreSQL |
-| [rag-financial-pipeline](#) | RAG on Open Finance data — 74M+ companies, risk & scoring | LangChain · pgvector · Supabase |
-| [brazil-companies-api](#) | Public API over Receita Federal data — 50M CNPJs, real-time filters | Python · FastAPI · PostgreSQL |
-| [pix-etl-pipeline](#) | Pix transaction ETL — millions of events/day, reconciliation | Kafka · Spark · Python |
-| [multi-model-llm-router](#) | OpenRouter-based dynamic routing across Claude, GPT, Llama | Python · FastAPI · OpenRouter |
-| [self-hosted-supabase](#) | Full Supabase stack self-hosted — Docker Compose, production-ready | Docker · PostgreSQL · PostgREST |
+| [llm-agent-crm](https://github.com/devviniciusfmk-sys/llm-agent-crm) | LangGraph agent automating CRM via WhatsApp — 20k leads/month | LangGraph · FastAPI · PostgreSQL |
+| [rag-financial-pipeline](https://github.com/devviniciusfmk-sys/rag-financial-pipeline) | RAG on Open Finance data — 74M+ companies, risk & scoring | LangChain · pgvector · Supabase |
+| [brazil-companies-api](https://github.com/devviniciusfmk-sys/brazil-companies-api) | Public API over Receita Federal data — 50M CNPJs, real-time filters | Python · FastAPI · PostgreSQL |
+| [pix-etl-pipeline](https://github.com/devviniciusfmk-sys/pix-etl-pipeline) | Pix transaction ETL — millions of events/day, reconciliation | Kafka · Spark · Python |
+| [multi-model-llm-router](https://github.com/devviniciusfmk-sys/multi-model-llm-router) | OpenRouter-based dynamic routing across Claude, GPT, Llama | Python · FastAPI · OpenRouter |
+| [self-hosted-supabase](https://github.com/devviniciusfmk-sys/self-hosted-supabase) | Full Supabase stack self-hosted — Docker Compose, production-ready | Docker · PostgreSQL · PostgREST |
 
 ---
 
@@ -93,3 +93,4 @@ Remote B2B contracts and full-time roles worldwide — AI Engineering, Senior Da
 Industries: fintech, health, SaaS.
 
 📧 viniciusfmk36@gmail.com · [LinkedIn](https://www.linkedin.com/in/viniciusfernandes-1b3a79361) · **Available now**
+
