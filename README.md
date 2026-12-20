@@ -1,6 +1,8 @@
 # Vinicius Fernandes
 
-AI & Backend Engineer in Rio Grande, Brazil. I build LLM agents, RAG systems and Python/TypeScript backends that hold up under real load. Open to remote work.
+AI Engineer & Backend Engineer in Rio Grande, Brazil (UTC-3), open to remote roles worldwide. I build production LLM agents, RAG pipelines and MCP systems with Python, FastAPI, TypeScript and PostgreSQL.
+
+**Focus:** AI engineering, backend engineering, LLM agents, RAG, MCP, LangGraph, Python, FastAPI, TypeScript, Node.js, PostgreSQL, pgvector, Docker and CI/CD. Open to remote AI Engineer and Backend Engineer roles.
 
 ## Projects
 
@@ -13,5 +15,6 @@ AI & Backend Engineer in Rio Grande, Brazil. I build LLM agents, RAG systems and
 
 ## Links
 
+- [Portfolio](https://vinicius-fernandes-ai.vercel.app/)
 - [LinkedIn](https://www.linkedin.com/in/viniciusfmk36/)
 - [X](https://x.com/viniciusfmk36)
