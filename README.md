@@ -29,4 +29,4 @@ Python, FastAPI, TypeScript, SQL, REST APIs, Microservices, PostgreSQL/pgvector,
 - [multi-model-llm-router](https://github.com/devviniciusfmk-sys/multi-model-llm-router) — Multi-provider LLM routing with fallback, caching and cost-aware model selection.
 - [openbot-scripts-mcp](https://github.com/devviniciusfmk-sys/openbot-scripts-mcp) — MCP tools and automation scripts for AI agents.
 - [grokbot-crew-mcp](https://github.com/devviniciusfmk-sys/grokbot-crew-mcp) — Multi-agent crew workflows exposed through MCP.
-- [worbita-tracker](https://github.com/devviniciusfmk-sys/worbita-tracker) — First-party funnel tracker with Next.js, FastAPI and Supabase.
+- [worbita-tracker](https://github.com/devviniciusfmk-sys/worbita-tracker) — first-party funnel tracker with page script and collector, Cakto/Hotmart webhooks and Meta Conversions API integration (Node.js, PostgreSQL).
