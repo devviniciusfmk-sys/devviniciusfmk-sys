@@ -35,3 +35,7 @@ Portuguese (native) · Spanish (working proficiency) · English (basic conversat
 - [openbot-scripts-mcp](https://github.com/devviniciusfmk-sys/openbot-scripts-mcp) — MCP tools and automation scripts for agent workflows.
 - [grokbot-crew-mcp](https://github.com/devviniciusfmk-sys/grokbot-crew-mcp) — Multi-agent crew workflows over MCP.
 - [worbita-tracker](https://github.com/devviniciusfmk-sys/worbita-tracker) — first-party funnel tracker with attribution and event pipelines.
+
+## Secure MCP Agent
+I build AI agents with safety first. Read-only tools by default. Writes need approval. Every step is saved in an audit log. RAG answers with sources. More than 170 tests across my MCP servers. I learn fast and I want to improve my English every day.
+![Secure MCP Agent](secure-mcp-agent-vinicius-fernandes.png)
