@@ -1,41 +1,51 @@
 # Vinicius Fernandes
 
-## Senior AI & Backend Engineer | Python · FastAPI · LLM Agents · RAG · LangGraph · pgvector | Remote (UTC-3)
+**Senior AI Engineer** in Rio Grande, Brazil (UTC-3). I build LLM agents, MCP servers and RAG systems on Python, FastAPI and PostgreSQL.
 
-Senior AI & Backend Engineer with 7+ years building APIs, data-intensive systems, LLM agents and RAG systems. Based in Rio Grande, Brazil (UTC-3), with overlap with the Americas and Europe.
+I have 7 years of backend and full-stack work behind me. Today I am co-founder and AI/Backend Engineer at Ambern, where we run WhatsApp agents for real customers. I am open to full-time remote roles.
 
-**Actively seeking a full-time remote role and available to start immediately.**
+[Portfolio](https://vinicius-fernandes-ai.vercel.app) · [LinkedIn](https://www.linkedin.com/in/viniciusfmk36/) · vinicius@ambern.dev
 
-- Portfolio: https://vinicius-fernandes-ai.vercel.app
-- LinkedIn: https://www.linkedin.com/in/viniciusfmk36/
-- Email: vinicius@ambern.dev
+## Start here
 
-## Stack
+### [grokbot-crew-mcp](https://github.com/devviniciusfmk-sys/grokbot-crew-mcp)
 
-Python, FastAPI, TypeScript, SQL, REST APIs, Microservices, PostgreSQL/pgvector, Apache Kafka, Docker, CI/CD, GitHub Actions, Linux, AWS, LLM Agents, LangChain, LangGraph, RAG, Vector Databases, MCP, Prompt Engineering, Data Engineering, ETL, MongoDB, Supabase, Automation and WhatsApp Business API.
+An MCP task board that lets one orchestrator hand out work to other agents and collect the results. It starts read-only, and writes need an explicit mode.
 
-## Selected impact
+`TypeScript` `MCP SDK v2` `SQLite`
 
-- WhatsApp AI agents handling 500+ conversations/month
-- Lead qualification time reduced by ~50%
-- Kafka pipelines at 1M+ messages/day
-- API p95 latency reduced from ~900ms to ~200ms
-- Ambern automation saving ~30 hours/month
-- Checkout and orders dashboard processing 200+ orders/month
+<a href="https://github.com/devviniciusfmk-sys/grokbot-crew-mcp"><img src="images/grokbot-crew-mcp.png" alt="Terminal demo: the orchestrator sends a task and a simulated bot finishes it" width="620"></a>
 
-## Languages
+### [rag-financial-pipeline](https://github.com/devviniciusfmk-sys/rag-financial-pipeline)
 
-Portuguese (native) · Spanish (working proficiency) · English (basic conversational; strong technical reading and writing)
+Questions and answers over public Brazilian company data. Vector search alone missed exact company names, so it mixes pgvector with trigram matching.
 
-## Projects
+`Python` `FastAPI` `pgvector`
 
-- [rag-financial-pipeline](https://github.com/devviniciusfmk-sys/rag-financial-pipeline) — RAG pipeline for financial documents with hybrid search and evaluation.
-- [llm-agent-crm](https://github.com/devviniciusfmk-sys/llm-agent-crm) — LLM agent workflows for CRM automation and lead qualification.
-- [multi-model-llm-router](https://github.com/devviniciusfmk-sys/multi-model-llm-router) — Multi-provider LLM routing with fallbacks and cost controls.
-- [openbot-scripts-mcp](https://github.com/devviniciusfmk-sys/openbot-scripts-mcp) — MCP tools and automation scripts for agent workflows.
-- [grokbot-crew-mcp](https://github.com/devviniciusfmk-sys/grokbot-crew-mcp) — Multi-agent crew workflows over MCP.
-- [worbita-tracker](https://github.com/devviniciusfmk-sys/worbita-tracker) — first-party funnel tracker with attribution and event pipelines.
+<a href="https://github.com/devviniciusfmk-sys/rag-financial-pipeline"><img src="images/rag-dashboard.jpg" alt="Dashboard over the 22,637 indexed records" width="620"></a>
 
-## Secure MCP Agent
-I build AI agents with safety first. Read-only tools by default. Writes need approval. Every step is saved in an audit log. RAG answers with sources. More than 170 tests across my MCP servers. I learn fast and I want to improve my English every day.
-![Secure MCP Agent](secure-mcp-agent-vinicius-fernandes.png)
+### [NextUp](https://github.com/devviniciusfmk-sys/fullstack-tasks) · [live demo](https://nextup.ambern.dev)
+
+A task manager that picks your next task and tells you why. It has an MCP server, so an agent can use it too.
+
+`React` `Node` `PostgreSQL`
+
+<a href="https://github.com/devviniciusfmk-sys/fullstack-tasks"><img src="images/nextup.png" alt="NextUp, Today view" width="620"></a>
+
+### More work
+
+- [realtime-payments-pipeline](https://github.com/devviniciusfmk-sys/realtime-payments-pipeline): payment events through Kafka, Spark, dbt and Airflow, with replay checks. It runs locally on synthetic data.
+- [openbot-scripts-mcp](https://github.com/devviniciusfmk-sys/openbot-scripts-mcp): a read-only-by-default MCP server to check on a team of agents.
+- [multi-model-llm-router](https://github.com/devviniciusfmk-sys/multi-model-llm-router): one OpenAI-compatible endpoint that picks a model per task and falls back when a call fails.
+
+## Results at work
+
+- **Ambern** (since 2025): WhatsApp agents that handle 500+ conversations a month, and a checkout with 200+ orders a month.
+- **NuvixTech** (2025 to 2026): LangGraph agents that cut lead qualification time by about 50%.
+- **Vulkan** (2022 to 2024): Kafka pipelines with 1M+ messages a day, and API p95 latency down from about 900 ms to 200 ms.
+
+## How I work
+
+I use AI coding agents every day. I define the problem, the limits and the tests, and a different model reviews the code before I merge. I write down what a project does not do yet.
+
+Portuguese (native) · Spanish (professional) · English (good reading and writing, speaking in progress)
