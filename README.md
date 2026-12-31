@@ -8,6 +8,14 @@ I have 7 years of backend and full-stack work behind me. Today I am co-founder a
 
 ## Start here
 
+### [heavy-equipment-graphrag](https://github.com/devviniciusfmk-sys/heavy-equipment-graphrag) · [live demo](https://ambern.dev/graphrag/)
+
+Finds the right torque for a machine's serial number and shows the manual page behind it. A knowledge graph keeps old and new manual versions apart, and the answer is refused when a check fails. The machine in the picture and its manuals are fictional.
+
+`Python` `FastAPI` `PostgreSQL` `GraphRAG`
+
+<a href="https://ambern.dev/graphrag/machine3d/"><img src="images/graphrag-machine-3d.png" alt="3D excavator with ten numbered parts. The swing motor seal is selected and the panel shows its torque, a safety warning and the manual excerpt" width="620"></a>
+
 ### [grokbot-crew-mcp](https://github.com/devviniciusfmk-sys/grokbot-crew-mcp)
 
 An MCP task board that lets one orchestrator hand out work to other agents and collect the results. It starts read-only, and writes need an explicit mode.
