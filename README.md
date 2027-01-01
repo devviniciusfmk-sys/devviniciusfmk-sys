@@ -44,7 +44,7 @@ A task manager that picks your next task and tells you why. It has an MCP server
 
 ### More work
 
-- [LLM Agent CRM](https://github.com/devviniciusfmk-sys/llm-agent-crm): an AI agent suggests moving a deal and quotes the customer's message. A person approves it.
+- [LLM Agent CRM](https://github.com/devviniciusfmk-sys/llm-agent-crm) ([live demo](https://ambern.dev/crm/)): an AI agent suggests moving a deal and quotes the customer's message. A person approves it.
 - [realtime-payments-pipeline](https://github.com/devviniciusfmk-sys/realtime-payments-pipeline): payment events through Kafka, Spark, dbt and Airflow, with replay checks. It runs locally on synthetic data.
 - [openbot-scripts-mcp](https://github.com/devviniciusfmk-sys/openbot-scripts-mcp): a read-only-by-default MCP server to check on a team of agents.
 - [multi-model-llm-router](https://github.com/devviniciusfmk-sys/multi-model-llm-router): one OpenAI-compatible endpoint that picks a model per task and falls back when a call fails.
