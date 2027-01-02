@@ -4,7 +4,7 @@
 
 I have 7 years of backend and full-stack work behind me. Today I am co-founder and AI/Backend Engineer at Ambern, where we run WhatsApp agents for real customers. I am open to full-time remote roles.
 
-Ambern: RAG and GraphRAG for technical documents, n8n automation and databases. [ambern.dev](https://ambern.dev) · [all projects](https://ambern.dev/projects/)
+Ambern: complete web apps, RAG and GraphRAG for technical documents, n8n automation and databases. [ambern.dev](https://ambern.dev) · [all projects](https://ambern.dev/projects/)
 
 [Portfolio](https://vinicius-fernandes-ai.vercel.app) · [LinkedIn](https://www.linkedin.com/in/viniciusfmk36/) · vinicius@ambern.dev
 
