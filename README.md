@@ -18,6 +18,14 @@ Finds the right torque for a machine's serial number and shows the source that p
 
 <a href="https://ambern.dev/graphrag/machine3d/"><img src="images/graphrag-machine-3d.png" alt="3D excavator with ten numbered parts. The swing motor seal is selected and the panel shows its torque, a safety warning and the manual excerpt" width="620"></a>
 
+### [kyc-screening-demo](https://github.com/devviniciusfmk-sys/kyc-screening-demo) · [live demo](https://ambern.dev/screening/)
+
+Screens fictitious customer records against fictitious sanctions lists and shows the rule and the evidence behind each decision. In my tests it recognized 92 of 100 same-name pairs, with 3 false alarms in 100.
+
+`Python` `FastAPI` `React` `TypeScript`
+
+<a href="https://ambern.dev/screening/"><img src="images/kyc-screening.png" alt="Screening result: one letter differs between the application name and the sanctions list entry, so the case needs review" width="620"></a>
+
 ### [grokbot-crew-mcp](https://github.com/devviniciusfmk-sys/grokbot-crew-mcp)
 
 An MCP task board that lets one orchestrator hand out work to other agents and collect the results. It starts read-only, and writes need an explicit mode.
