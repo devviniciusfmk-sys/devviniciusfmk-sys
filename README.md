@@ -12,7 +12,7 @@ Ambern: complete web apps, RAG and GraphRAG for technical documents, n8n automat
 
 ### [heavy-equipment-graphrag](https://github.com/devviniciusfmk-sys/heavy-equipment-graphrag) · [live demo](https://ambern.dev/graphrag/) · [1:42 film](https://ambern.dev/graphrag/#film)
 
-Finds the right torque for a machine's serial number and shows the manual page behind it. A knowledge graph keeps old and new manual versions apart, and the answer is refused when a check fails. The machine in the picture and its manuals are fictional.
+Finds the right torque for a machine's serial number and shows the source that proves it. A knowledge graph keeps old and new manual versions apart, and the answer is refused when a check fails. The machine in the picture and its manuals are fictional.
 
 `Python` `FastAPI` `PostgreSQL` `GraphRAG`
 
